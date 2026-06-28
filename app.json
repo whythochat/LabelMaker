@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "LabelMaker",
+    "slug": "labelmaker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "labelmaker",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.labelmaker.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "LabelMaker uses the camera to run on-device object detection and auto-save labeled snapshots.",
+        "NSPhotoLibraryAddUsageDescription": "LabelMaker saves detected snapshots to your photo library.",
+        "NSPhotoLibraryUsageDescription": "LabelMaker organizes detected snapshots in your photo library."
+      }
+    },
+    "android": {
+      "package": "com.labelmaker.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "LabelMaker needs camera access to detect and label objects in real time.",
+          "enableFrameProcessors": true
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "LabelMaker saves detected snapshots to your library.",
+          "savePhotosPermission": "LabelMaker saves detected snapshots to your library.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          },
+          "ios": {
+            "deploymentTarget": "15.1"
+          }
+        }
+      ]
+    ]
+  }
+}

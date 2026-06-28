@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Expo / native build output
+.expo/
+dist/
+web-build/
+android/
+ios/
+*.orig.*
+
+# Native model weights — large binaries, supply your own (see assets/models/README.md)
+# Comment this out if you want to commit the model.
+assets/models/*.tflite
+
+# Metro / Babel
+.metro-health-check*
+
+# Logs & env
+*.log
+.env*.local
+
+# macOS
+.DS_Store
